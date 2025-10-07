@@ -1,0 +1,528 @@
+[
+  {
+    "cuisine": "Southern Recipes",
+    "title": "Sweet Potato Pie",
+    "rating": 4.8,
+    "prep_time": 15,
+    "cook_time": 100,
+    "total_time": 115,
+    "description": "Shared from a Southern recipe, this homemade sweet potato pie is a classic dessert that brings warmth and comfort to any table. With a flaky crust and smooth, spiced filling, it's perfect for holidays or any special occasion.",
+    "nutrients": {
+      "calories": "389 kcal",
+      "carbohydrateContent": "48 g",
+      "cholesterolContent": "78 mg",
+      "fiberContent": "3 g",
+      "proteinContent": "5 g",
+      "saturatedFatContent": "10 g",
+      "sodiumContent": "254 mg",
+      "sugarContent": "28 g",
+      "fatContent": "21 g"
+    },
+    "serves": "8 servings"
+  },
+  {
+    "cuisine": "Italian",
+    "title": "Classic Margherita Pizza",
+    "rating": 4.9,
+    "prep_time": 20,
+    "cook_time": 12,
+    "total_time": 32,
+    "description": "A traditional Italian pizza with fresh mozzarella, basil, and tomato sauce on a crispy crust. Simple ingredients that create an unforgettable taste.",
+    "nutrients": {
+      "calories": "285 kcal",
+      "carbohydrateContent": "35 g",
+      "cholesterolContent": "25 mg",
+      "fiberContent": "2 g",
+      "proteinContent": "12 g",
+      "saturatedFatContent": "5 g",
+      "sodiumContent": "680 mg",
+      "sugarContent": "4 g",
+      "fatContent": "10 g"
+    },
+    "serves": "4 servings"
+  },
+  {
+    "cuisine": "Mexican",
+    "title": "Chicken Tacos",
+    "rating": 4.6,
+    "prep_time": 15,
+    "cook_time": 20,
+    "total_time": 35,
+    "description": "Flavorful chicken tacos with fresh toppings, cilantro, and lime. A quick and delicious meal perfect for weeknight dinners or casual gatherings.",
+    "nutrients": {
+      "calories": "320 kcal",
+      "carbohydrateContent": "28 g",
+      "cholesterolContent": "65 mg",
+      "fiberContent": "4 g",
+      "proteinContent": "22 g",
+      "saturatedFatContent": "4 g",
+      "sodiumContent": "450 mg",
+      "sugarContent": "3 g",
+      "fatContent": "12 g"
+    },
+    "serves": "6 servings"
+  },
+  {
+    "cuisine": "Asian",
+    "title": "Pad Thai",
+    "rating": 4.7,
+    "prep_time": 25,
+    "cook_time": 15,
+    "total_time": 40,
+    "description": "A classic Thai street food dish featuring rice noodles, shrimp, peanuts, and a tangy tamarind sauce. Balance of sweet, sour, and savory flavors.",
+    "nutrients": {
+      "calories": "450 kcal",
+      "carbohydrateContent": "55 g",
+      "cholesterolContent": "120 mg",
+      "fiberContent": "3 g",
+      "proteinContent": "18 g",
+      "saturatedFatContent": "3 g",
+      "sodiumContent": "890 mg",
+      "sugarContent": "12 g",
+      "fatContent": "16 g"
+    },
+    "serves": "4 servings"
+  },
+  {
+    "cuisine": "American",
+    "title": "Classic Cheeseburger",
+    "rating": 4.5,
+    "prep_time": 10,
+    "cook_time": 15,
+    "total_time": 25,
+    "description": "Juicy beef patty with melted cheese, lettuce, tomato, and special sauce on a toasted bun. An American classic that never gets old.",
+    "nutrients": {
+      "calories": "550 kcal",
+      "carbohydrateContent": "42 g",
+      "cholesterolContent": "95 mg",
+      "fiberContent": "2 g",
+      "proteinContent": "28 g",
+      "saturatedFatContent": "12 g",
+      "sodiumContent": "980 mg",
+      "sugarContent": "8 g",
+      "fatContent": "28 g"
+    },
+    "serves": "4 servings"
+  },
+  {
+    "cuisine": "Mediterranean",
+    "title": "Greek Salad",
+    "rating": 4.4,
+    "prep_time": 15,
+    "cook_time": 0,
+    "total_time": 15,
+    "description": "Fresh and vibrant salad with cucumbers, tomatoes, olives, feta cheese, and a light olive oil dressing. Healthy and refreshing.",
+    "nutrients": {
+      "calories": "180 kcal",
+      "carbohydrateContent": "12 g",
+      "cholesterolContent": "22 mg",
+      "fiberContent": "3 g",
+      "proteinContent": "6 g",
+      "saturatedFatContent": "4 g",
+      "sodiumContent": "520 mg",
+      "sugarContent": "7 g",
+      "fatContent": "13 g"
+    },
+    "serves": "4 servings"
+  },
+  {
+    "cuisine": "French",
+    "title": "Beef Bourguignon",
+    "rating": 4.9,
+    "prep_time": 30,
+    "cook_time": 180,
+    "total_time": 210,
+    "description": "A classic French stew with tender beef braised in red wine with vegetables and herbs. Rich, hearty, and deeply flavorful.",
+    "nutrients": {
+      "calories": "520 kcal",
+      "carbohydrateContent": "22 g",
+      "cholesterolContent": "110 mg",
+      "fiberContent": "4 g",
+      "proteinContent": "38 g",
+      "saturatedFatContent": "8 g",
+      "sodiumContent": "720 mg",
+      "sugarContent": "6 g",
+      "fatContent": "24 g"
+    },
+    "serves": "6 servings"
+  },
+  {
+    "cuisine": "Indian",
+    "title": "Chicken Tikka Masala",
+    "rating": 4.8,
+    "prep_time": 30,
+    "cook_time": 40,
+    "total_time": 70,
+    "description": "Marinated chicken pieces in a creamy, spiced tomato sauce. A beloved Indian dish known for its rich flavors and aromatic spices.",
+    "nutrients": {
+      "calories": "420 kcal",
+      "carbohydrateContent": "18 g",
+      "cholesterolContent": "95 mg",
+      "fiberContent": "3 g",
+      "proteinContent": "32 g",
+      "saturatedFatContent": "10 g",
+      "sodiumContent": "850 mg",
+      "sugarContent": "8 g",
+      "fatContent": "24 g"
+    },
+    "serves": "6 servings"
+  },
+  {
+    "cuisine": "Japanese",
+    "title": "Sushi Rolls",
+    "rating": 4.6,
+    "prep_time": 45,
+    "cook_time": 0,
+    "total_time": 45,
+    "description": "Fresh sushi rolls with fish, vegetables, and seasoned rice wrapped in nori. A delicate and healthy Japanese delicacy.",
+    "nutrients": {
+      "calories": "280 kcal",
+      "carbohydrateContent": "42 g",
+      "cholesterolContent": "28 mg",
+      "fiberContent": "2 g",
+      "proteinContent": "12 g",
+      "saturatedFatContent": "1 g",
+      "sodiumContent": "620 mg",
+      "sugarContent": "6 g",
+      "fatContent": "6 g"
+    },
+    "serves": "4 servings"
+  },
+  {
+    "cuisine": "Spanish",
+    "title": "Paella",
+    "rating": 4.7,
+    "prep_time": 20,
+    "cook_time": 45,
+    "total_time": 65,
+    "description": "Traditional Spanish rice dish with seafood, chicken, and saffron. A festive one-pan meal bursting with Mediterranean flavors.",
+    "nutrients": {
+      "calories": "480 kcal",
+      "carbohydrateContent": "52 g",
+      "cholesterolContent": "135 mg",
+      "fiberContent": "3 g",
+      "proteinContent": "28 g",
+      "saturatedFatContent": "3 g",
+      "sodiumContent": "920 mg",
+      "sugarContent": "4 g",
+      "fatContent": "14 g"
+    },
+    "serves": "6 servings"
+  },
+  {
+    "cuisine": "Chinese",
+    "title": "Kung Pao Chicken",
+    "rating": 4.5,
+    "prep_time": 20,
+    "cook_time": 15,
+    "total_time": 35,
+    "description": "Spicy stir-fried chicken with peanuts, vegetables, and chili peppers. A Sichuan classic with a perfect balance of heat and flavor.",
+    "nutrients": {
+      "calories": "380 kcal",
+      "carbohydrateContent": "24 g",
+      "cholesterolContent": "75 mg",
+      "fiberContent": "4 g",
+      "proteinContent": "26 g",
+      "saturatedFatContent": "3 g",
+      "sodiumContent": "1100 mg",
+      "sugarContent": "10 g",
+      "fatContent": "18 g"
+    },
+    "serves": "4 servings"
+  },
+  {
+    "cuisine": "Middle Eastern",
+    "title": "Falafel",
+    "rating": 4.6,
+    "prep_time": 30,
+    "cook_time": 15,
+    "total_time": 45,
+    "description": "Crispy chickpea fritters seasoned with herbs and spices. A popular Middle Eastern street food that's both flavorful and vegetarian-friendly.",
+    "nutrients": {
+      "calories": "320 kcal",
+      "carbohydrateContent": "38 g",
+      "cholesterolContent": "0 mg",
+      "fiberContent": "8 g",
+      "proteinContent": "12 g",
+      "saturatedFatContent": "2 g",
+      "sodiumContent": "540 mg",
+      "sugarContent": "4 g",
+      "fatContent": "14 g"
+    },
+    "serves": "6 servings"
+  },
+  {
+    "cuisine": "Korean",
+    "title": "Bibimbap",
+    "rating": 4.8,
+    "prep_time": 30,
+    "cook_time": 20,
+    "total_time": 50,
+    "description": "Korean rice bowl with seasoned vegetables, meat, egg, and gochujang sauce. A colorful and nutritious one-bowl meal.",
+    "nutrients": {
+      "calories": "420 kcal",
+      "carbohydrateContent": "58 g",
+      "cholesterolContent": "185 mg",
+      "fiberContent": "5 g",
+      "proteinContent": "18 g",
+      "saturatedFatContent": "4 g",
+      "sodiumContent": "780 mg",
+      "sugarContent": "8 g",
+      "fatContent": "12 g"
+    },
+    "serves": "4 servings"
+  },
+  {
+    "cuisine": "Greek",
+    "title": "Moussaka",
+    "rating": 4.7,
+    "prep_time": 40,
+    "cook_time": 60,
+    "total_time": 100,
+    "description": "Layered eggplant casserole with spiced meat sauce and creamy béchamel. A comforting Greek classic perfect for family dinners.",
+    "nutrients": {
+      "calories": "480 kcal",
+      "carbohydrateContent": "28 g",
+      "cholesterolContent": "95 mg",
+      "fiberContent": "6 g",
+      "proteinContent": "24 g",
+      "saturatedFatContent": "12 g",
+      "sodiumContent": "680 mg",
+      "sugarContent": "10 g",
+      "fatContent": "28 g"
+    },
+    "serves": "8 servings"
+  },
+  {
+    "cuisine": "Vietnamese",
+    "title": "Pho",
+    "rating": 4.9,
+    "prep_time": 20,
+    "cook_time": 120,
+    "total_time": 140,
+    "description": "Aromatic Vietnamese noodle soup with beef or chicken, fresh herbs, and rice noodles. A comforting bowl full of complex flavors.",
+    "nutrients": {
+      "calories": "380 kcal",
+      "carbohydrateContent": "45 g",
+      "cholesterolContent": "65 mg",
+      "fiberContent": "3 g",
+      "proteinContent": "28 g",
+      "saturatedFatContent": "4 g",
+      "sodiumContent": "1250 mg",
+      "sugarContent": "6 g",
+      "fatContent": "10 g"
+    },
+    "serves": "6 servings"
+  },
+  {
+    "cuisine": "Brazilian",
+    "title": "Feijoada",
+    "rating": 4.5,
+    "prep_time": 30,
+    "cook_time": 180,
+    "total_time": 210,
+    "description": "Brazil's national dish - a hearty black bean stew with various cuts of pork. Rich, smoky, and traditionally served with rice and orange slices.",
+    "nutrients": {
+      "calories": "520 kcal",
+      "carbohydrateContent": "42 g",
+      "cholesterolContent": "85 mg",
+      "fiberContent": "12 g",
+      "proteinContent": "32 g",
+      "saturatedFatContent": "8 g",
+      "sodiumContent": "980 mg",
+      "sugarContent": "4 g",
+      "fatContent": "22 g"
+    },
+    "serves": "8 servings"
+  },
+  {
+    "cuisine": "Turkish",
+    "title": "Kebabs",
+    "rating": 4.6,
+    "prep_time": 25,
+    "cook_time": 15,
+    "total_time": 40,
+    "description": "Grilled skewers of marinated meat with vegetables. A Turkish staple that's smoky, juicy, and packed with flavor.",
+    "nutrients": {
+      "calories": "380 kcal",
+      "carbohydrateContent": "12 g",
+      "cholesterolContent": "92 mg",
+      "fiberContent": "2 g",
+      "proteinContent": "32 g",
+      "saturatedFatContent": "6 g",
+      "sodiumContent": "720 mg",
+      "sugarContent": "5 g",
+      "fatContent": "22 g"
+    },
+    "serves": "6 servings"
+  },
+  {
+    "cuisine": "Caribbean",
+    "title": "Jerk Chicken",
+    "rating": 4.7,
+    "prep_time": 20,
+    "cook_time": 45,
+    "total_time": 65,
+    "description": "Spicy marinated chicken grilled to perfection with Caribbean jerk seasoning. Bold flavors with a perfect kick of heat.",
+    "nutrients": {
+      "calories": "360 kcal",
+      "carbohydrateContent": "8 g",
+      "cholesterolContent": "125 mg",
+      "fiberContent": "1 g",
+      "proteinContent": "38 g",
+      "saturatedFatContent": "3 g",
+      "sodiumContent": "680 mg",
+      "sugarContent": "6 g",
+      "fatContent": "18 g"
+    },
+    "serves": "6 servings"
+  },
+  {
+    "cuisine": "Moroccan",
+    "title": "Tagine",
+    "rating": 4.8,
+    "prep_time": 30,
+    "cook_time": 120,
+    "total_time": 150,
+    "description": "Slow-cooked Moroccan stew with meat, vegetables, dried fruits, and aromatic spices. A fragrant and exotic one-pot meal.",
+    "nutrients": {
+      "calories": "420 kcal",
+      "carbohydrateContent": "38 g",
+      "cholesterolContent": "78 mg",
+      "fiberContent": "6 g",
+      "proteinContent": "28 g",
+      "saturatedFatContent": "5 g",
+      "sodiumContent": "620 mg",
+      "sugarContent": "18 g",
+      "fatContent": "16 g"
+    },
+    "serves": "6 servings"
+  },
+  {
+    "cuisine": "German",
+    "title": "Schnitzel",
+    "rating": 4.5,
+    "prep_time": 20,
+    "cook_time": 15,
+    "total_time": 35,
+    "description": "Breaded and fried veal or pork cutlet. Crispy on the outside, tender on the inside - a German comfort food classic.",
+    "nutrients": {
+      "calories": "480 kcal",
+      "carbohydrateContent": "28 g",
+      "cholesterolContent": "145 mg",
+      "fiberContent": "2 g",
+      "proteinContent": "36 g",
+      "saturatedFatContent": "6 g",
+      "sodiumContent": "580 mg",
+      "sugarContent": "2 g",
+      "fatContent": "24 g"
+    },
+    "serves": "4 servings"
+  },
+  {
+    "cuisine": "Lebanese",
+    "title": "Hummus",
+    "rating": 4.4,
+    "prep_time": 15,
+    "cook_time": "NaN",
+    "total_time": 15,
+    "description": "Creamy chickpea dip blended with tahini, lemon, and garlic. A versatile Middle Eastern spread perfect for sharing.",
+    "nutrients": {
+      "calories": "180 kcal",
+      "carbohydrateContent": "18 g",
+      "cholesterolContent": "0 mg",
+      "fiberContent": "5 g",
+      "proteinContent": "6 g",
+      "saturatedFatContent": "1 g",
+      "sodiumContent": "320 mg",
+      "sugarContent": "1 g",
+      "fatContent": "9 g"
+    },
+    "serves": "8 servings"
+  },
+  {
+    "cuisine": "Ethiopian",
+    "title": "Doro Wat",
+    "rating": "NaN",
+    "prep_time": 30,
+    "cook_time": 90,
+    "total_time": 120,
+    "description": "Spicy Ethiopian chicken stew with berbere spice and hard-boiled eggs. Traditionally served with injera flatbread.",
+    "nutrients": {
+      "calories": "420 kcal",
+      "carbohydrateContent": "22 g",
+      "cholesterolContent": "245 mg",
+      "fiberContent": "4 g",
+      "proteinContent": "32 g",
+      "saturatedFatContent": "8 g",
+      "sodiumContent": "720 mg",
+      "sugarContent": "8 g",
+      "fatContent": "24 g"
+    },
+    "serves": "6 servings"
+  },
+  {
+    "cuisine": "Peruvian",
+    "title": "Ceviche",
+    "rating": 4.7,
+    "prep_time": 30,
+    "cook_time": 0,
+    "total_time": 30,
+    "description": "Fresh fish marinated in citrus juice with onions, cilantro, and chili peppers. A refreshing and zesty Peruvian specialty.",
+    "nutrients": {
+      "calories": "220 kcal",
+      "carbohydrateContent": "12 g",
+      "cholesterolContent": "58 mg",
+      "fiberContent": "2 g",
+      "proteinContent": "28 g",
+      "saturatedFatContent": "1 g",
+      "sodiumContent": "420 mg",
+      "sugarContent": "4 g",
+      "fatContent": "6 g"
+    },
+    "serves": "4 servings"
+  },
+  {
+    "cuisine": "Thai",
+    "title": "Green Curry",
+    "rating": 4.8,
+    "prep_time": 20,
+    "cook_time": 25,
+    "total_time": 45,
+    "description": "Creamy coconut curry with green chilies, vegetables, and your choice of protein. Aromatic, spicy, and utterly satisfying.",
+    "nutrients": {
+      "calories": "450 kcal",
+      "carbohydrateContent": "32 g",
+      "cholesterolContent": "65 mg",
+      "fiberContent": "4 g",
+      "proteinContent": "24 g",
+      "saturatedFatContent": "18 g",
+      "sodiumContent": "880 mg",
+      "sugarContent": "8 g",
+      "fatContent": "28 g"
+    },
+    "serves": "4 servings"
+  },
+  {
+    "cuisine": "Polish",
+    "title": "Pierogi",
+    "rating": 4.6,
+    "prep_time": 60,
+    "cook_time": 20,
+    "total_time": 80,
+    "description": "Traditional Polish dumplings filled with potato, cheese, or meat. Boiled and then pan-fried to golden perfection.",
+    "nutrients": {
+      "calories": "380 kcal",
+      "carbohydrateContent": "52 g",
+      "cholesterolContent": "42 mg",
+      "fiberContent": "3 g",
+      "proteinContent": "12 g",
+      "saturatedFatContent": "6 g",
+      "sodiumContent": "540 mg",
+      "sugarContent": "4 g",
+      "fatContent": "14 g"
+    },
+    "serves": "6 servings"
+  }
+]
+
